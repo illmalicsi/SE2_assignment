@@ -68,3 +68,19 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+
+## Task Management System (React js)
+
+<img src="src/Components/Assets/ss1.png">
+<img src="src/Components/Assets/ss2.png">
+<img src="src/Components/Assets/ss3.png">
+<img src="src/Components/Assets/ss4.png">
+<img src="src/Components/Assets/ss5.png">
+<img src="src/Components/Assets/ss6.png">
+<img src="src/Components/Assets/ss7.png">
+<img src="src/Components/Assets/ss8.png">
+<img src="src/Components/Assets/ss9.png">
+
+
